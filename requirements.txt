@@ -1,0 +1,10 @@
+spacy>=3.7
+presidio-analyzer>=2.2
+python-docx>=1.0
+PyMuPDF>=1.23
+pandas>=2.0
+openpyxl>=3.1
+dateparser>=1.2
+flashtext>=2.7
+faker>=20.0
+PyQt5>=5.15
